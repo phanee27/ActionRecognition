@@ -3,7 +3,7 @@
 ### 🚀 Deep Learning · Video Classification · UCF101
 
 This project is a complete **human action recognition system** using a hybrid **CNN + LSTM** architecture in PyTorch.  
-It supports **any number of UCF101 classes** — simply download the dataset and choose which classes to include.
+It supports **any number of UCF101 classes** - simply download the dataset and choose which classes to include.
 
 A **Flask web app** is included for real-time video action prediction.
 
@@ -46,9 +46,6 @@ mkdir dataset/UCF101_COPY
 
 Official link:
 [https://www.crcv.ucf.edu/research/data-sets/ucf101/](https://www.crcv.ucf.edu/research/data-sets/ucf101/)
-
-Alternative (Kaggle):
-[https://www.kaggle.com/datasets/ushaerm/ucf101](https://www.kaggle.com/datasets/ushaerm/ucf101)
 
 Download the dataset → extract only the classes you want → place them into:
 
